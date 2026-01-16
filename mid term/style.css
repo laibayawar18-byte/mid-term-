@@ -1,0 +1,69 @@
+.section{
+  padding:70px;
+  text-align:center;
+}
+
+.events-row{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+}
+
+.event-card{
+  width:260px;
+  background:#fff;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.event-card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+}
+
+.community-hero{
+  padding:80px;
+  text-align:center;
+  background:#f2f3ff;
+}
+
+.how-it-works{
+  padding:60px;
+  background:#fafafa;
+}
+
+.steps{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.step{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.08);
+}
+
+.contact form{
+  max-width:400px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact input,
+.contact textarea{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.footer{
+  background:#1f1f1f;
+  color:#ccc;
+  text-align:center;
+  padding:25px;
+}
